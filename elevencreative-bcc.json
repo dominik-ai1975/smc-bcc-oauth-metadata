@@ -1,0 +1,16 @@
+{
+  "client_id": "https://dominik-ai1975.github.io/smc-bcc-oauth-metadata/elevencreative-bcc.json",
+  "client_name": "STUDIO MAX CREATIVE Business Control Centre",
+  "redirect_uris": [
+    "http://127.0.0.1:53684/oauth/elevencreative/callback"
+  ],
+  "grant_types": [
+    "authorization_code",
+    "refresh_token"
+  ],
+  "response_types": [
+    "code"
+  ],
+  "token_endpoint_auth_method": "none",
+  "scope": "user_read speech_history_read"
+}
