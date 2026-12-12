@@ -12,5 +12,5 @@
     "code"
   ],
   "token_endpoint_auth_method": "none",
-  "scope": "user_read speech_history_read"
+  "scope": "user_read speech_history_read flows"
 }
