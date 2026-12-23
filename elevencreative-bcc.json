@@ -12,5 +12,5 @@
     "code"
   ],
   "token_endpoint_auth_method": "none",
-  "scope": "user_read speech_history_read flows"
+  "scope": "user_read speech_history_read flows text_to_speech image_video_generation voice_generation"
 }
